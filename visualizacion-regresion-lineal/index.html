@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimos Cuadrados Ordinarios y MSE en Regresion Lineal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2rem;
+            background: linear-gradient(135deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .section {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid #334155;
+        }
+
+        .section h2 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: #38bdf8;
+        }
+
+        .sim-wrapper {
+            display: flex;
+            justify-content: center;
+            margin: 1rem 0;
+        }
+
+        .sim-wrapper iframe {
+            width: 100%;
+            min-height: 650px;
+            border-radius: 12px;
+            border: 2px solid #334155;
+        }
+
+        p {
+            color: #cbd5e1;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Minimos Cuadrados Ordinarios (OLS)</h1>
+        <p class="subtitle">Visualización interactiva del cálculo de errores cuadráticos y su impacto en la regresión
+            lineal.</p>
+
+        <div class="section">
+            <h2>Simulación Interactiva — PhET</h2>
+            <p>Explora cómo cambian los cuadrados de error al mover los puntos y la línea de regresión.</p>
+            <div class="sim-wrapper">
+                <iframe
+                    src="https://phet.colorado.edu/sims/html/least-squares-regression/latest/least-squares-regression_en.html"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
